@@ -3,8 +3,6 @@
 
 ¡Bienvenido a mi espacio de organización y aprendizaje personal!
 
-holaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
-
 ## ✨ Secciones
 
 - [📁 Sobre mí](about.md)
